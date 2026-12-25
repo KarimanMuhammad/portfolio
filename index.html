@@ -1,0 +1,1332 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kariman Abdelmajed | Junior Data Analyst Portfolio</title>
+  <meta name="description"
+    content="Portfolio of Kariman Abdelmajed — Junior Data Analyst and Microsoft Certified Power BI Data Analyst Associate (PL-300) specializing in SQL, Python, Power BI, and Excel analytics." />
+  <meta name="author" content="Kariman Abdelmajed" />
+
+  <!-- Open Graph / Social Sharing -->
+  <meta property="og:title" content="Kariman Abdelmajed | Junior Data Analyst Portfolio" />
+  <meta property="og:description"
+    content="Turning Data into Insights. Turning Insights into Better Decisions. Explore end-to-end SQL, Python, Power BI, and Excel analytics projects." />
+  <meta property="og:type" content="website" />
+
+  <!-- Fonts: Space Grotesk, Plus Jakarta Sans, JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet" />
+
+  <link rel="icon" type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%23A5B5A0'/%3E%3Cstop offset='100%25' stop-color='%23C5CFBD'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='url(%23g)'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Arial,sans-serif' font-weight='700' font-size='26' fill='%2314221F'%3EKA%3C/text%3E%3C/svg%3E" />
+
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- ===================== Navigation Bar ===================== -->
+  <header class="site-header" id="siteHeader">
+    <div class="container nav-inner">
+      <a href="#home" class="brand" aria-label="Kariman Abdelmajed — Home">
+        <span class="brand-mark" aria-hidden="true">KA</span>
+        <span class="brand-name">Kariman<span class="brand-dot">.</span></span>
+      </a>
+
+      <nav aria-label="Primary navigation">
+        <ul class="nav-links">
+          <li><a href="#home" class="nav-link active" data-section="home" aria-current="true">Home</a></li>
+          <li><a href="#about" class="nav-link" data-section="about">About</a></li>
+          <li><a href="#skills" class="nav-link" data-section="skills">Skills</a></li>
+          <li><a href="#projects" class="nav-link" data-section="projects">Projects</a></li>
+          <li><a href="#experience" class="nav-link" data-section="experience">Experience</a></li>
+          <li><a href="#education" class="nav-link" data-section="education">Education</a></li>
+          <li><a href="#certifications" class="nav-link" data-section="certifications">Certifications</a></li>
+          <li><a href="#contact" class="nav-link" data-section="contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="icon-btn" id="themeToggle" aria-label="Switch to light mode" aria-pressed="false"
+          title="Switch to light mode">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path
+              d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41">
+            </path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+          </svg>
+        </button>
+
+        <button type="button" class="icon-btn mobile-menu-btn" id="mobileMenuBtn" aria-label="Open navigation menu"
+          aria-expanded="false" aria-controls="mobileNav">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+            stroke-linejoin="round" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7"></line>
+            <line x1="4" y1="12" x2="20" y2="12"></line>
+            <line x1="4" y1="17" x2="20" y2="17"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-nav" id="mobileNav" hidden>
+    <nav aria-label="Mobile navigation">
+      <ul class="mobile-nav-list">
+        <li><a href="#home" class="nav-link active" data-section="home">Home</a></li>
+        <li><a href="#about" class="nav-link" data-section="about">About</a></li>
+        <li><a href="#skills" class="nav-link" data-section="skills">Skills</a></li>
+        <li><a href="#projects" class="nav-link" data-section="projects">Projects</a></li>
+        <li><a href="#experience" class="nav-link" data-section="experience">Experience</a></li>
+        <li><a href="#education" class="nav-link" data-section="education">Education</a></li>
+        <li><a href="#certifications" class="nav-link" data-section="certifications">Certifications</a></li>
+        <li><a href="#contact" class="nav-link" data-section="contact">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+
+  <main id="main-content">
+    <!-- ===================== Hero Section ===================== -->
+    <section class="hero" id="home" aria-labelledby="hero-headline">
+      <div class="hero-glow hero-glow-1" aria-hidden="true"></div>
+      <div class="hero-glow hero-glow-2" aria-hidden="true"></div>
+
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="hero-badge">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>Open to Junior Data Analyst Opportunities</span>
+          </div>
+
+          <p class="hero-role">Junior Data Analyst | Business Intelligence &amp; Data Analytics</p>
+
+          <h1 class="hero-title" id="hero-headline">
+            Finding Clarity in <span class="gradient-text">Complex Data</span>.
+          </h1>
+
+          <p class="hero-summary">
+            Driven by curiosity, analytical thinking, and a passion for understanding the bigger picture.
+          </p>
+
+          <div class="hero-cta-row">
+            <a href="#projects" class="btn btn-primary">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round" aria-hidden="true">
+                <rect x="3" y="3" width="7" height="7" rx="1"></rect>
+                <rect x="14" y="3" width="7" height="7" rx="1"></rect>
+                <rect x="14" y="14" width="7" height="7" rx="1"></rect>
+                <rect x="3" y="14" width="7" height="7" rx="1"></rect>
+              </svg>
+              <span>Explore My Projects</span>
+            </a>
+            <a href="assets/Kariman_CV.pdf" class="btn btn-secondary" download="Kariman_Abdelmajed_CV.pdf">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <polyline points="7 10 12 15 17 10"></polyline>
+                <line x1="12" y1="15" x2="12" y2="3"></line>
+              </svg>
+              <span>Download CV</span>
+            </a>
+          </div>
+
+          <div class="hero-single-stat" aria-label="Key project scale statistic">
+            <span class="hero-single-stat-val tabular">+2.9M</span>
+            <span class="hero-single-stat-label">Records Analyzed</span>
+          </div>
+        </div>
+
+        <!-- Actual Portrait Photo (4:5 Frame) -->
+        <aside class="hero-visual" aria-label="Portrait of Kariman Abdelmajed">
+          <div class="portrait-frame">
+            <img src="assets/profile.jpg" alt="Portrait of Kariman Abdelmajed, Junior Data Analyst" class="portrait-img"
+              width="480" height="600" />
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ===================== About Section ===================== -->
+    <section class="section section-alt" id="about" aria-labelledby="about-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">ABOUT ME</span>
+          <h2 class="section-title" id="about-heading">The Scenario Is Always Incomplete.</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-copy reveal">
+            <p>
+              What we see is not always the full picture. There are missing details, hidden connections, and questions
+              that haven't been asked yet.
+            </p>
+            <p>
+              That mindset is what draws me to Data Analytics. With an engineering background, I naturally approach
+              problems by breaking them down, exploring different possibilities, and looking for the reasoning behind
+              the results.
+            </p>
+          </div>
+
+          <div class="about-highlights reveal">
+            <div class="highlight-card">
+              <div class="highlight-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"></polygon>
+                </svg>
+              </div>
+              <div>
+                <h3>Technical Foundation</h3>
+                <p>Built through Space Navigation studies, R&amp;D calibration testing, and structured Python &amp; SQL
+                  workflows.</p>
+              </div>
+            </div>
+
+            <div class="highlight-card">
+              <div class="highlight-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <circle cx="11" cy="11" r="8"></circle>
+                  <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                </svg>
+              </div>
+              <div>
+                <h3>Curiosity Behind the Numbers</h3>
+                <p>Looking beyond surface KPIs to understand operating context, recurring patterns, and root causes.</p>
+              </div>
+            </div>
+
+            <div class="highlight-card">
+              <div class="highlight-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <path d="M21 12a9 9 0 1 1-3-6.7L21 8"></path>
+                  <polyline points="21 3 21 8 16 8"></polyline>
+                </svg>
+              </div>
+              <div>
+                <h3>Continuous Learning &amp; Adaptability</h3>
+                <p>Certified in Power BI (PL-300) and Google Data Analytics, consistently expanding hands-on analytical
+                  depth.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== What I Bring ===================== -->
+    <section class="section" id="approach" aria-labelledby="approach-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">What I Bring</span>
+          <h2 class="section-title" id="approach-heading">How I approach analytical problems</h2>
+          <p class="section-subtitle">
+            More than a set of tools — a structured way of validating data, questioning assumptions, and communicating
+            findings clearly to decision-makers.
+          </p>
+        </div>
+
+        <div class="approach-grid">
+          <article class="approach-card reveal">
+            <span class="approach-num">01</span>
+            <h3>Engineering Rigor</h3>
+            <p>Careful data validation, reconciliation checks, and structured documentation so insights rest on
+              trustworthy foundations.</p>
+          </article>
+
+          <article class="approach-card reveal">
+            <span class="approach-num">02</span>
+            <h3>Structured Problem-Solving</h3>
+            <p>Breaking broad questions into testable hypotheses and examining issues across multiple dimensions and
+              operating contexts.</p>
+          </article>
+
+          <article class="approach-card reveal">
+            <span class="approach-num">03</span>
+            <h3>Business Context First</h3>
+            <p>Connecting SQL queries, metrics, and models back to operational realities — highlighting where teams
+              should look first.</p>
+          </article>
+
+          <article class="approach-card reveal">
+            <span class="approach-num">04</span>
+            <h3>Clear Data Storytelling</h3>
+            <p>Designing focused dashboards and concise recommendations that make analytical evidence easy to explore
+              and act on.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== Technical Skills ===================== -->
+    <section class="section section-alt" id="skills" aria-labelledby="skills-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Technical Skills</span>
+          <h2 class="section-title" id="skills-heading">Tools &amp; capabilities verified through hands-on work</h2>
+          <p class="section-subtitle">
+            Focused on the practical stack used across my CV, certifications, and end-to-end analytics projects.
+          </p>
+        </div>
+
+        <div class="skills-grid">
+          <article class="skill-card reveal">
+            <div class="skill-card-head">
+              <div class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <polyline points="16 18 22 12 16 6"></polyline>
+                  <polyline points="8 6 2 12 8 18"></polyline>
+                </svg>
+              </div>
+              <h3>Programming &amp; Data Analysis</h3>
+            </div>
+            <ul class="skill-tags">
+              <li class="skill-tag">Python</li>
+              <li class="skill-tag">Pandas</li>
+              <li class="skill-tag">NumPy</li>
+              <li class="skill-tag">Data Cleaning</li>
+              <li class="skill-tag">Data Transformation</li>
+              <li class="skill-tag">Exploratory Data Analysis (EDA)</li>
+              <li class="skill-tag">Trend Analysis</li>
+              <li class="skill-tag">KPI Development</li>
+            </ul>
+          </article>
+
+          <article class="skill-card reveal">
+            <div class="skill-card-head">
+              <div class="skill-icon alt" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <ellipse cx="12" cy="5" rx="9" ry="3"></ellipse>
+                  <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"></path>
+                  <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path>
+                </svg>
+              </div>
+              <h3>Databases &amp; SQL</h3>
+            </div>
+            <ul class="skill-tags">
+              <li class="skill-tag">SQL</li>
+              <li class="skill-tag">Microsoft SQL Server</li>
+              <li class="skill-tag">MySQL</li>
+              <li class="skill-tag">SQLAlchemy</li>
+              <li class="skill-tag">SSMS</li>
+              <li class="skill-tag">Joins</li>
+              <li class="skill-tag">Common Table Expressions (CTEs)</li>
+              <li class="skill-tag">Window Functions</li>
+              <li class="skill-tag">SQL Views &amp; Data Extraction</li>
+            </ul>
+          </article>
+
+          <article class="skill-card reveal">
+            <div class="skill-card-head">
+              <div class="skill-icon amber" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <line x1="18" y1="20" x2="18" y2="10"></line>
+                  <line x1="12" y1="20" x2="12" y2="4"></line>
+                  <line x1="6" y1="20" x2="6" y2="14"></line>
+                </svg>
+              </div>
+              <h3>Business Intelligence &amp; Visualization</h3>
+            </div>
+            <ul class="skill-tags">
+              <li class="skill-tag">Power BI</li>
+              <li class="skill-tag">DAX</li>
+              <li class="skill-tag">Power Query M</li>
+              <li class="skill-tag">Tableau</li>
+              <li class="skill-tag">Data Modeling</li>
+              <li class="skill-tag">Dashboard Development</li>
+              <li class="skill-tag">Data Visualization</li>
+              <li class="skill-tag">Plotly</li>
+            </ul>
+          </article>
+
+          <article class="skill-card reveal">
+            <div class="skill-card-head">
+              <div class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+                  <line x1="3" y1="9" x2="21" y2="9"></line>
+                  <line x1="3" y1="15" x2="21" y2="15"></line>
+                  <line x1="9" y1="3" x2="9" y2="21"></line>
+                </svg>
+              </div>
+              <h3>Excel &amp; Analytical Tools</h3>
+            </div>
+            <ul class="skill-tags">
+              <li class="skill-tag">Microsoft Excel</li>
+              <li class="skill-tag">Pivot Tables</li>
+              <li class="skill-tag">Pivot Charts</li>
+              <li class="skill-tag">Slicers</li>
+              <li class="skill-tag">VLOOKUP &amp; XLOOKUP</li>
+              <li class="skill-tag">Advanced Formulas</li>
+            </ul>
+          </article>
+
+          <article class="skill-card span-wide reveal">
+            <div class="skill-card-head">
+              <div class="skill-icon alt" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="3"></circle>
+                  <path
+                    d="M12 2v3M12 19v3M4.93 4.93l2.12 2.12M16.95 16.95l2.12 2.12M2 12h3M19 12h3M4.93 19.07l2.12-2.12M16.95 7.05l2.12-2.12">
+                  </path>
+                </svg>
+              </div>
+              <h3>Machine Learning &amp; Supporting Workflow Tools</h3>
+            </div>
+            <ul class="skill-tags">
+              <li class="skill-tag">Scikit-learn</li>
+              <li class="skill-tag">K-Means Clustering</li>
+              <li class="skill-tag">Supervised &amp; Unsupervised Learning</li>
+              <li class="skill-tag">Model Evaluation</li>
+              <li class="skill-tag">Matplotlib</li>
+              <li class="skill-tag">Seaborn</li>
+              <li class="skill-tag">ETL Processes</li>
+              <li class="skill-tag">Jupyter Notebook</li>
+              <li class="skill-tag">GitHub</li>
+              <li class="skill-tag">Requests &amp; BeautifulSoup</li>
+              <li class="skill-tag">n8n Workflow Automation</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== Featured Projects (EXACTLY 4) ===================== -->
+    <section class="section" id="projects" aria-labelledby="projects-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Featured Projects</span>
+          <h2 class="section-title" id="projects-heading">Four end-to-end analytics case studies</h2>
+          <p class="section-subtitle">
+            Each project card presents its cover visual, analytical scope, and tools. Click <strong>Read Case Study
+              Details</strong> to explore full findings and actual dashboard screenshots.
+          </p>
+        </div>
+
+        <div class="projects-stack">
+          <!-- PROJECT 1: Manufacturing Efficiency (Main Featured Spotlight) -->
+          <article class="project-card project-featured reveal" id="project-manufacturing">
+            <!-- 1. Project Cover Image -->
+            <div class="project-cover-banner">
+              <img src="assets/covers/manufacturing-cover.jpg"
+                alt="Conceptual cover illustration showing a modern smart manufacturing facility with robotic production equipment and subtle energy-flow lines"
+                loading="lazy" />
+            </div>
+
+            <!-- 2 & 3. Title, Description, KPIs, Technologies & Actions -->
+            <div class="project-overview-grid">
+              <div class="project-overview-meta">
+                <div class="project-badges">
+                  <span class="badge badge-featured">★ Primary Featured Project</span>
+                  <span class="badge badge-index">01 / 04</span>
+                </div>
+
+                <h3 class="project-title">Manufacturing Efficiency Analytics &amp; Decision Support</h3>
+
+                <p class="project-desc">
+                  An end-to-end manufacturing analytics solution combining SQL Server, Python, Machine Learning, and
+                  Power BI to evaluate energy performance within comparable operating contexts — moving beyond raw
+                  energy monitoring toward prioritized decision support.
+                </p>
+
+                <div class="project-actions">
+                  <a href="https://github.com/KarimanMuhammad/Manufacturing_Efficiency_Project" target="_blank"
+                    rel="noopener noreferrer" class="btn btn-primary btn-sm">
+                    <span>View on GitHub</span>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                      stroke-linejoin="round" aria-hidden="true">
+                      <line x1="7" y1="17" x2="17" y2="7"></line>
+                      <polyline points="7 7 17 7 17 17"></polyline>
+                    </svg>
+                  </a>
+                  <button type="button" class="details-toggle" aria-expanded="false"
+                    aria-controls="details-manufacturing">
+                    <span class="toggle-label">Read Case Study Details</span>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                      stroke-linejoin="round" aria-hidden="true">
+                      <polyline points="6 9 12 15 18 9"></polyline>
+                    </svg>
+                  </button>
+                </div>
+              </div>
+
+              <div class="project-overview-side">
+                <div class="kpi-row">
+                  <div class="kpi-box">
+                    <div class="kpi-val tabular">2.9M</div>
+                    <div class="kpi-label">Energy readings validated</div>
+                  </div>
+                  <div class="kpi-box">
+                    <div class="kpi-val tabular">13K</div>
+                    <div class="kpi-label">Downtime events (2 plants)</div>
+                  </div>
+                  <div class="kpi-box">
+                    <div class="kpi-val tabular">88.43K</div>
+                    <div class="kpi-label">Excess energy (kWh) flagged</div>
+                  </div>
+                  <div class="kpi-box">
+                    <div class="kpi-val tabular">29 / 33</div>
+                    <div class="kpi-label">Immediate / High-priority cases</div>
+                  </div>
+                </div>
+
+                <div class="tech-list" aria-label="Technologies used">
+                  <span class="tech-chip">Python</span>
+                  <span class="tech-chip">Pandas</span>
+                  <span class="tech-chip">NumPy</span>
+                  <span class="tech-chip">SQLAlchemy</span>
+                  <span class="tech-chip">SQL Server</span>
+                  <span class="tech-chip">Scikit-learn</span>
+                  <span class="tech-chip">Power BI</span>
+                  <span class="tech-chip">DAX</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="project-details-panel" id="details-manufacturing" hidden>
+              <div class="details-grid">
+                <div class="details-col">
+                  <h4>Problem &amp; Objective</h4>
+                  <p>Energy usage naturally varies with production levels and operating conditions, so absolute energy
+                    comparisons can hide recurring efficiency gaps. The goal was to benchmark actual vs. expected energy
+                    within comparable operating contexts and help managers identify where to investigate first.</p>
+                </div>
+                <div class="details-col">
+                  <h4>Analytical Workflow</h4>
+                  <ul>
+                    <li>Cleaned &amp; validated 2.9M energy readings and 13K downtime events in Python (duplicates,
+                      keys, business rules).</li>
+                    <li>Batch-loaded data into SQL Server via SQLAlchemy and reconciled row counts between Python and
+                      SQL.</li>
+                    <li>Built SQL analytics views (CTEs, Window Functions, Joins) combining impact, recurrence, recent
+                      activity, and trend evidence by Plant/Line/Machine/Product/Shift.</li>
+                    <li>Developed a 4-view Power BI decision-support dashboard with context drill-through.</li>
+                  </ul>
+                </div>
+                <div class="details-col">
+                  <h4>Verified Dashboard Snapshot</h4>
+                  <ul>
+                    <li>14M good items produced; 6.73M kWh total energy (0.46 kWh/unit).</li>
+                    <li>182K min unplanned downtime; 0.81% reject rate.</li>
+                    <li>88.43K kWh total excess energy identified across opportunities.</li>
+                    <li>54.00% of excess energy concentrated in the 29 immediate-priority investigations.</li>
+                  </ul>
+                </div>
+              </div>
+
+              <!-- Actual Repository Dashboard Screenshots (inside Case Study Details only) -->
+              <div class="project-gallery-block in-panel">
+                <div class="gallery-section-head">
+                  <span class="gallery-section-label">Actual Power BI Dashboard Screenshots</span>
+                  <div class="gallery-tabs" role="tablist" aria-label="Manufacturing dashboard views">
+                    <button type="button" class="gallery-tab active" role="tab" aria-selected="true"
+                      data-gallery="manufacturing" data-index="0">Executive Overview</button>
+                    <button type="button" class="gallery-tab" role="tab" aria-selected="false"
+                      data-gallery="manufacturing" data-index="1">Production Performance</button>
+                    <button type="button" class="gallery-tab" role="tab" aria-selected="false"
+                      data-gallery="manufacturing" data-index="2">Investigation Priorities</button>
+                    <button type="button" class="gallery-tab" role="tab" aria-selected="false"
+                      data-gallery="manufacturing" data-index="3">Investigation Evidence</button>
+                  </div>
+                </div>
+
+                <div class="gallery-frame" data-lightbox="manufacturing" role="button" tabindex="0"
+                  aria-label="Open Manufacturing Efficiency dashboard screenshot in full view">
+                  <img src="assets/projects/manufacturing/dashboard_01.png"
+                    alt="Power BI Executive Overview dashboard showing production volume, total energy consumption, energy intensity, unplanned downtime, and investigation signals"
+                    data-gallery-img="manufacturing" loading="lazy" />
+                  <span class="zoom-badge" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <polyline points="15 3 21 3 21 9"></polyline>
+                      <polyline points="9 21 3 21 3 15"></polyline>
+                      <line x1="21" y1="3" x2="14" y2="10"></line>
+                      <line x1="3" y1="21" x2="10" y2="14"></line>
+                    </svg>
+                    Click to expand
+                  </span>
+                </div>
+
+                <p class="gallery-caption" data-gallery-caption="manufacturing">
+                  View 1 of 4 — Executive Overview: 14M good items, 6.73M kWh total energy, 29 immediate investigations,
+                  and 54.00% immediate-priority energy share.
+                </p>
+              </div>
+            </div>
+          </article>
+
+          <!-- PROJECT 2: DataCo Smart Supply Chain Analytics -->
+          <article class="project-card reveal" id="project-dataco">
+            <!-- 1. Project Cover Image + 2 & 3. Overview -->
+            <div class="project-top-grid">
+              <div class="project-cover-col">
+                <div class="project-cover-frame">
+                  <img src="assets/covers/supply-chain-cover.jpg"
+                    alt="Conceptual cover illustration showing an automated shipping port and logistics hub with glowing supply chain network arcs"
+                    loading="lazy" />
+                </div>
+                <span class="cover-caption-tag">Project Cover · Conceptual Visual</span>
+              </div>
+
+              <div class="project-content-col">
+                <div class="project-badges">
+                  <span class="badge badge-index">02 / 04</span>
+                  <span class="badge badge-scope">5-Page Power BI Report</span>
+                </div>
+
+                <h3 class="project-title">DataCo Smart Supply Chain Analytics</h3>
+
+                <p class="project-desc">
+                  An end-to-end supply chain analytics project transforming 180,519 transactional order records into
+                  actionable business insights across sales, profitability, customer behavior, product mix, and delivery
+                  risk using Python, SQL, and Power BI.
+                </p>
+
+                <div class="kpi-row">
+                  <div class="kpi-box">
+                    <div class="kpi-val tabular">180,519</div>
+                    <div class="kpi-label">Records (53 → 44 cols)</div>
+                  </div>
+                  <div class="kpi-box">
+                    <div class="kpi-val tabular">36.78M</div>
+                    <div class="kpi-label">Total sales</div>
+                  </div>
+                  <div class="kpi-box">
+                    <div class="kpi-val tabular">3.97M</div>
+                    <div class="kpi-label">Recorded profit (10.78%)</div>
+                  </div>
+                  <div class="kpi-box">
+                    <div class="kpi-val tabular">54.82%</div>
+                    <div class="kpi-label">Delivery late rate</div>
+                  </div>
+                </div>
+
+                <div class="insight-callout">
+                  <strong>Key Insight &amp; Focus:</strong> Delivery delays affect <strong>54.82%</strong> of orders
+                  (highest in First Class shipping). Pacific Asia shows the lowest market profit margin
+                  (<strong>10.37%</strong>), warranting a review of discounts, shipping costs, and product mix.
+                </div>
+
+                <div class="tech-list" aria-label="Technologies used">
+                  <span class="tech-chip">Python</span>
+                  <span class="tech-chip">Pandas</span>
+                  <span class="tech-chip">NumPy</span>
+                  <span class="tech-chip">SQL / MySQL</span>
+                  <span class="tech-chip">Power BI</span>
+                  <span class="tech-chip">DAX</span>
+                </div>
+
+                <div class="project-actions">
+                  <a href="https://github.com/KarimanMuhammad/DataCo_Smart_Supply_Chain_Analytics" target="_blank"
+                    rel="noopener noreferrer" class="btn btn-primary btn-sm">
+                    <span>View on GitHub</span>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                      stroke-linejoin="round" aria-hidden="true">
+                      <line x1="7" y1="17" x2="17" y2="7"></line>
+                      <polyline points="7 7 17 7 17 17"></polyline>
+                    </svg>
+                  </a>
+                  <button type="button" class="details-toggle" aria-expanded="false" aria-controls="details-dataco">
+                    <span class="toggle-label">Read Case Study Details</span>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                      stroke-linejoin="round" aria-hidden="true">
+                      <polyline points="6 9 12 15 18 9"></polyline>
+                    </svg>
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <div class="project-details-panel" id="details-dataco" hidden>
+              <div class="details-grid">
+                <div class="details-col">
+                  <h4>Dataset Scope</h4>
+                  <ul>
+                    <li>180,519 order-item records; refined from 53 raw columns to 44 analytical columns.</li>
+                    <li>65,752 unique orders across 20,652 customers and 118 products.</li>
+                    <li>Source: DataCo Smart Supply Chain dataset (Kaggle).</li>
+                  </ul>
+                </div>
+                <div class="details-col">
+                  <h4>Analytical Approach</h4>
+                  <ul>
+                    <li>Data audit, cleaning, and feature engineering in Python (delay &amp; repeat-order indicators).
+                    </li>
+                    <li>Structured SQL queries covering executive KPIs, products, markets, logistics, and delay impact.
+                    </li>
+                    <li>Built a 5-page Power BI report: Overview, Product, Customer &amp; Market, Shipping, and Insights
+                      &amp; Recommendations.</li>
+                  </ul>
+                </div>
+                <div class="details-col">
+                  <h4>Business Recommendations</h4>
+                  <ul>
+                    <li>Investigate operational causes behind First Class shipping delays.</li>
+                    <li>Review Pacific Asia profitability drivers (discounts, shipping cost, product mix).</li>
+                    <li>Audit pricing and costs for negative-margin products such as the Bushnell Pro X7 Jolt Slope
+                      Rangefinder (-3.88% margin).</li>
+                  </ul>
+                </div>
+              </div>
+
+              <!-- Actual Repository Dashboard Screenshots (inside Case Study Details only) -->
+              <div class="project-gallery-block in-panel">
+                <div class="gallery-section-head">
+                  <span class="gallery-section-label">Actual Power BI Dashboard Screenshots (5 Pages)</span>
+                  <div class="gallery-tabs" role="tablist" aria-label="DataCo dashboard pages">
+                    <button type="button" class="gallery-tab active" role="tab" aria-selected="true"
+                      data-gallery="dataco" data-index="0">Overview</button>
+                    <button type="button" class="gallery-tab" role="tab" aria-selected="false" data-gallery="dataco"
+                      data-index="1">Product</button>
+                    <button type="button" class="gallery-tab" role="tab" aria-selected="false" data-gallery="dataco"
+                      data-index="2">Customer &amp; Market</button>
+                    <button type="button" class="gallery-tab" role="tab" aria-selected="false" data-gallery="dataco"
+                      data-index="3">Shipping &amp; Delivery</button>
+                    <button type="button" class="gallery-tab" role="tab" aria-selected="false" data-gallery="dataco"
+                      data-index="4">Insights &amp; Recs</button>
+                  </div>
+                </div>
+
+                <div class="gallery-frame" data-lightbox="dataco" role="button" tabindex="0"
+                  aria-label="Open DataCo Smart Supply Chain dashboard screenshot in full view">
+                  <img src="assets/projects/dataco/overview.png"
+                    alt="DataCo Power BI Executive Overview page displaying total sales, profit, margin, monthly sales trend, delivery reliability, and market contribution"
+                    data-gallery-img="dataco" loading="lazy" />
+                  <span class="zoom-badge" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <polyline points="15 3 21 3 21 9"></polyline>
+                      <polyline points="9 21 3 21 3 15"></polyline>
+                      <line x1="21" y1="3" x2="14" y2="10"></line>
+                      <line x1="3" y1="21" x2="10" y2="14"></line>
+                    </svg>
+                    Click to expand
+                  </span>
+                </div>
+
+                <p class="gallery-caption" data-gallery-caption="dataco">
+                  Page 1 of 5 — Executive Overview: 36.78M total sales, 3.97M recorded profit, 10.78% profit margin, and
+                  45.18% on-time delivery rate.
+                </p>
+              </div>
+            </div>
+          </article>
+
+          <!-- PROJECT 3: Customer Segmentation Using RFM & K-Means -->
+          <article class="project-card reveal" id="project-rfm">
+            <!-- 1. Project Cover Image + 2 & 3. Overview -->
+            <div class="project-top-grid">
+              <div class="project-cover-col">
+                <div class="project-cover-frame">
+                  <img src="assets/covers/customer-segmentation-cover.jpg"
+                    alt="Conceptual cover illustration depicting four distinct luminous node clusters representing RFM and K-Means customer segments"
+                    loading="lazy" />
+                </div>
+                <span class="cover-caption-tag">Project Cover · Conceptual Visual</span>
+              </div>
+
+              <div class="project-content-col">
+                <div class="project-badges">
+                  <span class="badge badge-index">03 / 04</span>
+                  <span class="badge badge-scope">Python · Unsupervised ML</span>
+                </div>
+
+                <h3 class="project-title">Customer Segmentation Using RFM &amp; K-Means</h3>
+
+                <p class="project-desc">
+                  Applies Recency, Frequency, and Monetary (RFM) analysis with K-Means clustering to group 2,000
+                  customers into four interpretable behavioral segments — creating a framework that can support targeted
+                  marketing, retention, and reactivation strategies.
+                </p>
+
+                <div class="rfm-approach-box">
+                  <h4>Analytical Approach</h4>
+                  <ul>
+                    <li>Validated data quality across Recency, Frequency, and Monetary dimensions for 2,000 customers.
+                    </li>
+                    <li>Standardized features with StandardScaler prior to K-Means clustering and evaluated K = 2 to K =
+                      8 using the Elbow Method and Silhouette Score.</li>
+                    <li>Profiled four final segments from observed RFM behavior: VIP (2.3%), Regular (16.3%), Occasional
+                      (60.5%), and At Risk (20.9%).</li>
+                  </ul>
+                </div>
+
+                <div class="tech-list" aria-label="Technologies used">
+                  <span class="tech-chip">Python</span>
+                  <span class="tech-chip">Pandas</span>
+                  <span class="tech-chip">Scikit-learn</span>
+                  <span class="tech-chip">StandardScaler</span>
+                  <span class="tech-chip">Matplotlib</span>
+                  <span class="tech-chip">Jupyter Notebook</span>
+                  <span class="tech-chip">Excel</span>
+                </div>
+
+                <div class="project-actions">
+                  <a href="https://github.com/KarimanMuhammad/Customer-Segmentation-Using-RFM-K-Means" target="_blank"
+                    rel="noopener noreferrer" class="btn btn-primary btn-sm">
+                    <span>View on GitHub</span>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                      stroke-linejoin="round" aria-hidden="true">
+                      <line x1="7" y1="17" x2="17" y2="7"></line>
+                      <polyline points="7 7 17 7 17 17"></polyline>
+                    </svg>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- PROJECT 4: Coffee Sales Analysis (Excel Scope) -->
+          <article class="project-card project-compact reveal" id="project-coffee">
+            <!-- 1. Project Cover Image + 2 & 3. Overview -->
+            <div class="project-top-grid">
+              <div class="project-cover-col">
+                <div class="project-cover-frame">
+                  <img src="assets/covers/coffee-sales-cover.jpg"
+                    alt="Conceptual cover illustration showing an artisan cup of steaming coffee and roasted beans on dark slate with a subtle rising teal wave line"
+                    loading="lazy" />
+                </div>
+                <span class="cover-caption-tag">Project Cover · Conceptual Visual</span>
+              </div>
+
+              <div class="project-content-col">
+                <div class="project-badges">
+                  <span class="badge badge-index">04 / 04</span>
+                  <span class="badge badge-scope">Microsoft Excel Dashboard</span>
+                </div>
+
+                <h3 class="project-title">Coffee Sales Analysis</h3>
+
+                <p class="project-desc">
+                  An Excel-based sales analysis exploring vending-machine coffee transactions across 2024 and 2025.
+                  Built using data cleaning, calculated fields, Pivot Tables, Pivot Charts, and interactive slicers to
+                  summarize revenue trends and purchasing behavior.
+                </p>
+
+                <div class="kpi-row">
+                  <div class="kpi-box">
+                    <div class="kpi-val tabular">~$122.3K</div>
+                    <div class="kpi-label">Total revenue</div>
+                  </div>
+                  <div class="kpi-box">
+                    <div class="kpi-val tabular">3,896</div>
+                    <div class="kpi-label">Transactions analyzed</div>
+                  </div>
+                  <div class="kpi-box">
+                    <div class="kpi-val tabular">+88%</div>
+                    <div class="kpi-label">Mar 2025 vs Mar 2024 YoY</div>
+                  </div>
+                  <div class="kpi-box">
+                    <div class="kpi-val tabular">~96%</div>
+                    <div class="kpi-label">Card payment share</div>
+                  </div>
+                </div>
+
+                <p class="project-desc" style="font-size: 0.9rem;">
+                  <strong>Additional findings:</strong> Weekdays generate approximately <strong>74%</strong> of revenue
+                  vs. <strong>26%</strong> on weekends, with Afternoon leading time-of-day sales (40.98%) and Latte
+                  generating the highest individual product revenue.
+                </p>
+
+                <div class="tech-list" aria-label="Technologies used">
+                  <span class="tech-chip">Microsoft Excel</span>
+                  <span class="tech-chip">Pivot Tables</span>
+                  <span class="tech-chip">Pivot Charts</span>
+                  <span class="tech-chip">Data Cleaning</span>
+                  <span class="tech-chip">Data Transformation</span>
+                  <span class="tech-chip">Time-Series Analysis</span>
+                </div>
+
+                <div class="project-actions">
+                  <a href="https://github.com/KarimanMuhammad/Coffee-Sales-Analysis-Excel" target="_blank"
+                    rel="noopener noreferrer" class="btn btn-primary btn-sm">
+                    <span>View on GitHub</span>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                      stroke-linejoin="round" aria-hidden="true">
+                      <line x1="7" y1="17" x2="17" y2="7"></line>
+                      <polyline points="7 7 17 7 17 17"></polyline>
+                    </svg>
+                  </a>
+                  <button type="button" class="details-toggle" aria-expanded="false" aria-controls="details-coffee">
+                    <span class="toggle-label">Read Case Study Details</span>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                      stroke-linejoin="round" aria-hidden="true">
+                      <polyline points="6 9 12 15 18 9"></polyline>
+                    </svg>
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Case Study Details + Actual Excel Dashboard Screenshot (inside Case Study Details only) -->
+            <div class="project-details-panel" id="details-coffee" hidden>
+              <div class="details-grid">
+                <div class="details-col">
+                  <h4>Objective &amp; Dataset</h4>
+                  <p>Analyzed historical coffee vending-machine transactions from 2024 and 2025 to evaluate revenue
+                    trends, product performance, payment preferences, and weekday vs. weekend purchasing patterns.</p>
+                </div>
+                <div class="details-col">
+                  <h4>Excel Workflow</h4>
+                  <ul>
+                    <li>Combined and cleaned 2024 and 2025 raw CSV transaction datasets.</li>
+                    <li>Created calculated fields (Transaction ID, Hour, Time of Day, calendar attributes).</li>
+                    <li>Built Pivot Tables, Pivot Charts, and dynamic slicers by Year, Month, Payment Method, and Coffee
+                      Product.</li>
+                  </ul>
+                </div>
+                <div class="details-col">
+                  <h4>Key Findings</h4>
+                  <ul>
+                    <li>Total revenue of approximately $122.3K across 3,896 transactions (~$31.38 average order value).
+                    </li>
+                    <li>March 2025 revenue grew ~88% YoY compared with March 2024.</li>
+                    <li>Card payments represent ~96% of sales; weekdays drive ~74% of revenue.</li>
+                  </ul>
+                </div>
+              </div>
+
+              <div class="project-gallery-block in-panel">
+                <div class="gallery-section-head">
+                  <span class="gallery-section-label">Actual Excel Dashboard Screenshot</span>
+                </div>
+
+                <div class="gallery-frame chart-matte" data-lightbox="coffee" role="button" tabindex="0"
+                  aria-label="Open Coffee Sales Analysis Excel dashboard screenshot in full view">
+                  <img src="assets/projects/coffee/dashboard.png"
+                    alt="Interactive Coffee Sales Performance Excel dashboard showing KPIs, slicers, payment method breakdown, weekday vs weekend split, time of day, YoY comparison, and top products"
+                    data-gallery-img="coffee" loading="lazy" />
+                  <span class="zoom-badge" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <polyline points="15 3 21 3 21 9"></polyline>
+                      <polyline points="9 21 3 21 3 15"></polyline>
+                      <line x1="21" y1="3" x2="14" y2="10"></line>
+                      <line x1="3" y1="21" x2="10" y2="14"></line>
+                    </svg>
+                    Click to expand
+                  </span>
+                </div>
+                <p class="gallery-caption">
+                  Interactive Excel Dashboard (2024–2025) with dynamic slicers by Year, Month, Payment Method, and
+                  Coffee Product.
+                </p>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== Professional Experience ===================== -->
+    <section class="section section-alt" id="experience" aria-labelledby="experience-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Experience</span>
+          <h2 class="section-title" id="experience-heading">Technical R&amp;D &amp; operational experience</h2>
+          <p class="section-subtitle">
+            Real-world engineering and live event operations roles that built transferable precision, troubleshooting,
+            and cross-team collaboration skills.
+          </p>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline-item reveal">
+            <div class="timeline-head">
+              <div>
+                <h3 class="timeline-role">Co-Founder &amp; R&amp;D Space Engineer</h3>
+                <p class="timeline-company">OFUQ Startup (OFUQ for Space Testing)</p>
+              </div>
+              <span class="timeline-date tabular">Jan 2025 – Apr 2025</span>
+            </div>
+            <ul class="timeline-bullets">
+              <li>Performed magnetic field calculations and calibration procedures for satellite testing systems.</li>
+              <li>Conducted 20+ calibration and testing procedures to evaluate system performance.</li>
+              <li>Contributed to Helmholtz Cage development and collaborated with multidisciplinary teams on
+                hardware-software integration.</li>
+              <li>The developed testing product was successfully sold to a company specializing in satellites.</li>
+            </ul>
+            <div class="transferable-row">
+              <span class="transferable-label">Transferable:</span>
+              <span class="tech-chip">Calibration &amp; Validation</span>
+              <span class="tech-chip">Structured Testing</span>
+              <span class="tech-chip">Quantitative Problem-Solving</span>
+              <span class="tech-chip">Cross-Team Collaboration</span>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal">
+            <div class="timeline-head">
+              <div>
+                <h3 class="timeline-role">Event Operations &amp; Technical Support Assistant</h3>
+                <p class="timeline-company">Elite For Conference Organizing — Assiut Branch</p>
+              </div>
+              <span class="timeline-date tabular">Aug 2024 – Dec 2025</span>
+            </div>
+            <ul class="timeline-bullets">
+              <li>Coordinated conference operations, room execution, and communication with speakers and organizing
+                teams to maintain smooth session flow.</li>
+              <li>Provided technical support during live medical conferences, handling schedule changes and operational
+                issues in time-sensitive situations.</li>
+              <li>Supported troubleshooting and escalated complex technical issues when required.</li>
+            </ul>
+            <div class="transferable-row">
+              <span class="transferable-label">Transferable:</span>
+              <span class="tech-chip">Real-Time Problem-Solving</span>
+              <span class="tech-chip">Operational Coordination</span>
+              <span class="tech-chip">Time Management</span>
+              <span class="tech-chip">Stakeholder Communication</span>
+            </div>
+          </article>
+        </div>
+
+
+    </section>
+
+    <!-- ===================== Education ===================== -->
+    <section class="section" id="education" aria-labelledby="education-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Education</span>
+          <h2 class="section-title" id="education-heading">Academic background</h2>
+        </div>
+
+        <article class="edu-card reveal">
+          <div class="edu-emblem" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+              stroke-linejoin="round">
+              <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+              <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+            </svg>
+          </div>
+          <div>
+            <div class="edu-head">
+              <div>
+                <h3 class="edu-degree">Bachelor's Degree in Navigation Sciences and Space Technology</h3>
+                <p class="edu-school">Beni-Suef University · Specialization: Space Navigation</p>
+              </div>
+              <span class="timeline-date tabular">Sep 2019 – Jul 2024</span>
+            </div>
+
+            <div class="edu-meta-pills">
+              <span class="edu-pill accent tabular">GPA: 3.71 / 4.00 (Excellent with honors)</span>
+              <span class="edu-pill">Graduated: 2024</span>
+            </div>
+
+            <div class="edu-details">
+              <p><strong>Relevant Coursework:</strong> Python Programming, Probability and Statistics.</p>
+              <p><strong>Graduation Project (Grade: A+):</strong> Developed an ADCS Testbed and Helmholtz Cage for
+                satellite attitude control simulation, involving sensor calibration, magnetic field analysis, and
+                performance evaluation.</p>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===================== Certifications ===================== -->
+    <section class="section section-alt" id="certifications" aria-labelledby="certs-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Certifications</span>
+          <h2 class="section-title" id="certs-heading">Professional certifications</h2>
+          <p class="section-subtitle">
+            Verified industry credentials supporting my Power BI and data analytics foundation.
+          </p>
+        </div>
+
+        <div class="certs-pro-grid certs-only">
+          <article class="cert-card pro reveal">
+            <div class="cert-top">
+              <div class="cert-badge-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <circle cx="12" cy="8" r="6"></circle>
+                  <path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"></path>
+                </svg>
+              </div>
+              <span class="cert-date tabular">Nov 2026</span>
+            </div>
+            <div>
+              <h3>Microsoft Certified: Power BI Data Analyst Associate (PL-300)</h3>
+              <p class="cert-issuer">Microsoft</p>
+            </div>
+            <p class="cert-desc">Industry certification validating end-to-end data preparation, data modeling, DAX
+              visualization, and Power BI deployment skills.</p>
+            <a href="https://learn.microsoft.com/api/credentials/share/en-us/KarimanMuhammad-8186/63F7BBA51F9A7A0A?sharingId=E503FD832659F2DC"
+              target="_blank" rel="noopener noreferrer" class="cert-link">
+              <span>View Credential</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round" aria-hidden="true">
+                <line x1="7" y1="17" x2="17" y2="7"></line>
+                <polyline points="7 7 17 7 17 17"></polyline>
+              </svg>
+            </a>
+          </article>
+
+          <article class="cert-card pro reveal">
+            <div class="cert-top">
+              <div class="cert-badge-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <circle cx="12" cy="8" r="6"></circle>
+                  <path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"></path>
+                </svg>
+              </div>
+              <span class="cert-date tabular">Aug 2026</span>
+            </div>
+            <div>
+              <h3>Google Data Analytics Professional Certificate</h3>
+              <p class="cert-issuer">Google / Coursera</p>
+            </div>
+            <p class="cert-desc">Comprehensive program covering the full data analytics lifecycle: asking questions,
+              preparing, cleaning, analyzing, sharing, and acting on data.</p>
+            <a href="https://www.coursera.org/account/accomplishments/professional-cert/ZXVVE070BJTG" target="_blank"
+              rel="noopener noreferrer" class="cert-link">
+              <span>View Credential</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round" aria-hidden="true">
+                <line x1="7" y1="17" x2="17" y2="7"></line>
+                <polyline points="7 7 17 7 17 17"></polyline>
+              </svg>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== Contact Section ===================== -->
+    <section class="section" id="contact" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="contact-layout contact-with-form reveal">
+          <!-- Left Column: Intro, CTAs & Compact Contact Methods -->
+          <div class="contact-info-col">
+            <div class="contact-copy">
+              <span class="section-eyebrow">CONTACT</span>
+              <h2 id="contact-heading">Let's Start a Conversation.</h2>
+              <p>
+                I'm open to Junior Data Analyst opportunities and connecting with teams that value analytical thinking,
+                problem-solving, and data-driven decision-making.
+              </p>
+              <p>
+                Whether you have an opportunity to discuss or would simply like to connect, I'd be glad to hear from
+                you.
+              </p>
+              <div class="hero-cta-row" style="margin-bottom: 0;">
+                <a href="mailto:karimanabdelmajed@gmail.com" class="btn btn-primary">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                    stroke-linejoin="round" aria-hidden="true">
+                    <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                    <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                  </svg>
+                  <span>Send an Email</span>
+                </a>
+                <a href="assets/Kariman_CV.pdf" class="btn btn-secondary" download="Kariman_Abdelmajed_CV.pdf">
+                  <span>Download CV</span>
+                </a>
+              </div>
+            </div>
+
+            <ul class="contact-list" aria-label="Contact methods">
+              <li class="contact-row">
+                <a href="mailto:karimanabdelmajed@gmail.com" class="contact-row-main"
+                  aria-label="Email Kariman Abdelmajed at karimanabdelmajed@gmail.com">
+                  <span class="contact-row-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                      stroke-linejoin="round">
+                      <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                      <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                    </svg>
+                  </span>
+                  <span class="contact-row-text">
+                    <span class="contact-label">Email</span>
+                    <span class="contact-value">karimanabdelmajed@gmail.com</span>
+                  </span>
+                </a>
+                <button type="button" class="copy-btn" data-copy="karimanabdelmajed@gmail.com"
+                  aria-label="Copy email address">Copy Email</button>
+              </li>
+
+              <li class="contact-row">
+                <a href="https://www.linkedin.com/in/kariman-muhammad/" target="_blank" rel="noopener noreferrer"
+                  class="contact-row-main">
+                  <span class="contact-row-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="currentColor">
+                      <path
+                        d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.26 2.37 4.26 5.45v6.29ZM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.72v20.56C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.72V1.72C24 .77 23.2 0 22.22 0Z" />
+                    </svg>
+                  </span>
+                  <span class="contact-row-text">
+                    <span class="contact-label">LinkedIn</span>
+                    <span class="contact-value">linkedin.com/in/kariman-muhammad</span>
+                  </span>
+                  <svg class="contact-ext-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <line x1="7" y1="17" x2="17" y2="7"></line>
+                    <polyline points="7 7 17 7 17 17"></polyline>
+                  </svg>
+                </a>
+              </li>
+
+              <li class="contact-row">
+                <a href="https://github.com/KarimanMuhammad" target="_blank" rel="noopener noreferrer"
+                  class="contact-row-main">
+                  <span class="contact-row-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="currentColor">
+                      <path
+                        d="M12 .5C5.65.5.5 5.65.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a10.98 10.98 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.39-5.25 5.67.41.35.78 1.05.78 2.12v3.14c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z" />
+                    </svg>
+                  </span>
+                  <span class="contact-row-text">
+                    <span class="contact-label">GitHub</span>
+                    <span class="contact-value">github.com/KarimanMuhammad</span>
+                  </span>
+                  <svg class="contact-ext-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <line x1="7" y1="17" x2="17" y2="7"></line>
+                    <polyline points="7 7 17 7 17 17"></polyline>
+                  </svg>
+                </a>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Right Column: Send a Message Form (EmailJS) -->
+          <div class="contact-form-wrap">
+            <div class="contact-form-head">
+              <h3>Send a Message</h3>
+              <p>Fill out the form below and your message will be sent directly to my inbox.</p>
+            </div>
+
+            <form id="contactForm" class="contact-form" novalidate>
+              <div class="form-row-grid">
+                <div class="form-field">
+                  <label for="contactName">Full Name <span class="req" aria-hidden="true">*</span></label>
+                  <input type="text" id="contactName" name="from_name" placeholder="Your full name" autocomplete="name"
+                    required aria-describedby="nameError" />
+                  <span class="field-error" id="nameError" role="alert" hidden></span>
+                </div>
+
+                <div class="form-field">
+                  <label for="contactEmail">Email Address <span class="req" aria-hidden="true">*</span></label>
+                  <input type="email" id="contactEmail" name="from_email" placeholder="you@example.com"
+                    autocomplete="email" required aria-describedby="emailError" />
+                  <span class="field-error" id="emailError" role="alert" hidden></span>
+                </div>
+              </div>
+
+              <div class="form-field">
+                <label for="contactSubject">Subject <span class="req" aria-hidden="true">*</span></label>
+                <input type="text" id="contactSubject" name="subject"
+                  placeholder="Opportunity, collaboration, or question" required aria-describedby="subjectError" />
+                <span class="field-error" id="subjectError" role="alert" hidden></span>
+              </div>
+
+              <div class="form-field">
+                <label for="contactMessage">Message <span class="req" aria-hidden="true">*</span></label>
+                <textarea id="contactMessage" name="message" rows="5" placeholder="Write your message here..." required
+                  aria-describedby="messageError"></textarea>
+                <span class="field-error" id="messageError" role="alert" hidden></span>
+              </div>
+
+              <div class="form-status" id="formStatus" role="status" aria-live="polite" hidden></div>
+
+              <button type="submit" class="btn btn-primary form-submit" id="formSubmitBtn">
+                <span class="btn-spinner" id="formSpinner" aria-hidden="true" hidden></span>
+                <svg class="btn-send-icon" id="formSendIcon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                  stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="22" y1="2" x2="11" y2="13"></line>
+                  <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                </svg>
+                <span id="formSubmitLabel">Send Message</span>
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================== Footer ===================== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <strong>Kariman Abdelmajed</strong>
+        <span>Junior Data Analyst | Business Intelligence &amp; Data Analytics</span>
+      </div>
+
+      <div class="footer-links">
+        <a href="https://github.com/KarimanMuhammad" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/in/kariman-muhammad/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="mailto:karimanabdelmajed@gmail.com">Email</a>
+      </div>
+
+      <div class="footer-right">
+        <span>© <span id="copyrightYear">2026</span> Kariman Abdelmajed</span>
+        <a href="#home" class="back-to-top" aria-label="Back to top">
+          <span>Top</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+            stroke-linejoin="round" aria-hidden="true">
+            <line x1="12" y1="19" x2="12" y2="5"></line>
+            <polyline points="5 12 12 5 19 12"></polyline>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===================== Image Lightbox Modal ===================== -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightboxTitle" hidden>
+    <div class="lightbox-dialog">
+      <div class="lightbox-bar">
+        <div>
+          <div class="lightbox-title" id="lightboxTitle">Dashboard Preview</div>
+          <div class="lightbox-sub" id="lightboxSub"></div>
+        </div>
+        <div class="lightbox-controls">
+          <button type="button" class="lightbox-btn" id="lightboxPrev" aria-label="Previous screenshot">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <polyline points="15 18 9 12 15 6"></polyline>
+            </svg>
+          </button>
+          <button type="button" class="lightbox-btn" id="lightboxNext" aria-label="Next screenshot">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <polyline points="9 18 15 12 9 6"></polyline>
+            </svg>
+          </button>
+          <button type="button" class="lightbox-btn" id="lightboxClose" aria-label="Close preview">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <line x1="18" y1="6" x2="6" y2="18"></line>
+              <line x1="6" y1="6" x2="18" y2="18"></line>
+            </svg>
+          </button>
+        </div>
+      </div>
+      <div class="lightbox-stage" id="lightboxStage">
+        <img id="lightboxImg" alt="" />
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js" defer></script>
+  <script src="js/main.js" defer></script>
+</body>
+
+</html>
