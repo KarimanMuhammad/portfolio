@@ -3145,3 +3145,34 @@ ul {
     align-items: flex-start;
   }
 }
+/* Keep Hero text and portrait side by side on mobile */
+@media (max-width: 600px) {
+  .hero-grid {
+    grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr);
+    align-items: center;
+    gap: 0.5rem;
+  }
+
+  .hero-content {
+    min-width: 0;
+  }
+
+  .hero-title {
+    font-size: clamp(1.45rem, 7vw, 2rem);
+  }
+
+  .hero-role {
+    font-size: 0.7rem;
+  }
+
+  .hero-summary {
+    font-size: 0.82rem;
+    line-height: 1.5;
+  }
+
+  .hero-stage {
+    width: 100%;
+    min-width: 0;
+    aspect-ratio: 4 / 4.5;
+  }
+}
